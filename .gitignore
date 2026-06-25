@@ -1,0 +1,15 @@
+.DS_Store
+._*
+
+# MATLAB / Simulink generated files
+slprj/
+*_sfcn_rtw/
+codegen/
+*.slxc
+*.autosave
+*.mex*
+*.asv
+
+# Temporary files
+*.tmp
+*.log
